@@ -1,0 +1,71 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.NewPage1"
+             BackgroundColor="#000000">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,40"
+                             Spacing="25"
+                             VerticalOptions="Center">
+
+            <Border StrokeThickness="0"
+                    BackgroundColor="Transparent"
+                    StrokeShape="RoundRectangle 15"
+                    HeightRequest="300"
+                    WidthRequest="300"
+                    HorizontalOptions="Center">
+                <Image Source="heart_light.jpg"
+                       Aspect="AspectFill"
+                       Clip="RoundRectangleGeometry 15,15,15,15"/>
+            </Border>
+
+            <VerticalStackLayout Spacing="2"
+                                 HorizontalOptions="Center">
+                <Label Text="Live long"
+                       TextColor="White"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center"/>
+                <Label Text="Lorem ipsum dolor sit amet"
+                       TextColor="#AAAAAA"
+                       FontSize="14"
+                       HorizontalTextAlignment="Center"/>
+            </VerticalStackLayout>
+
+            <Slider Minimum="0"
+                    Maximum="100"
+                    Value="40"
+                    ThumbColor="White"
+                    MaximumTrackColor="#444444"
+                    MinimumTrackColor="#00BCD4"/>
+
+            <HorizontalStackLayout Spacing="40"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center">
+                <ImageButton Source="prev.png"
+                             HeightRequest="35"
+                             WidthRequest="35"
+                             BackgroundColor="Transparent"/>
+                <Border StrokeThickness="0"
+                        BackgroundColor="#00BCD4"
+                        StrokeShape="Ellipse"
+                        HeightRequest="70"
+                        WidthRequest="70"
+                        HorizontalOptions="Center"
+                        VerticalOptions="Center">
+                    <ImageButton Source="play.png"
+                                 BackgroundColor="Transparent"
+                                 HeightRequest="40"
+                                 WidthRequest="40"
+                                 HorizontalOptions="Center"
+                                 VerticalOptions="Center"/>
+                </Border>
+                <ImageButton Source="next.png"
+                             HeightRequest="35"
+                             WidthRequest="35"
+                             BackgroundColor="Transparent"/>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
