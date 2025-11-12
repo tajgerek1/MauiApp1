@@ -11,9 +11,14 @@
         private async void OnOpenNewPageClicked(object sender, EventArgs e)
         {
             await Navigation.PushAsync(new NewPage1());
-            // cos
+            
         }
+        
+        private async void OnOpenNewPageClicked2(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new NewPage2());
 
+        }
 
 
     }

@@ -105,6 +105,7 @@
                          VerticalOptions="Center"
                          BackgroundColor="Transparent"/>
             <ImageButton Source="download.png"
+                         Clicked="OnOpenNewPageClicked2"
                          Grid.Column="2"
                          HorizontalOptions="Center"
                          VerticalOptions="Center"
